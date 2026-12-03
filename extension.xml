@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="addcollabrule">
+    <metadata>
+        <name>addcollabrule</name>
+        <version>2.1.0</version>
+        <status>approved</status>
+        <copyright>Copyright (C) ezpublishlegacyprojects; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/addcollabrule</info_url>
+    </metadata>
+</extension>
